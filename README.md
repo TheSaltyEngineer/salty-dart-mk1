@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/salty_dart_mk1_banner.png" alt="Salty Dart Mk1 — Code Name Hot Tamale" width="760">
+</p>
+
 # Salty Dart Mk1
 
 Open-source 3D-printed model rocket airframe designed in **[SolidCraft](https://solidcraft.io)** — a free, open-source parametric CAD app written in Rust.
